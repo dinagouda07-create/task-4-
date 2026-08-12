@@ -498,8 +498,6 @@ public:
             totalPerformance +=
                 c->calculatePerformance();
         }
-
-
         double average =
             totalPerformance / cars.size();
 
@@ -513,3 +511,60 @@ public:
              << average << endl;
     }
 };
+
+int main() {
+
+    Garage garage;
+
+    int choice;
+
+    do {
+
+        cout << "\n";
+        cout << "=================================\n";
+        cout << "   RADIATOR SPRINGS GARAGE\n";
+        cout << "=================================\n";
+
+        cout << "1. Check In a Car\n";
+        cout << "2. View Garage\n";
+        cout << "3. Find a Car\n";
+        cout << "4. Retire a Car\n";
+        cout << "5. Garage Report\n";
+        cout << "6. Exit\n";
+
+        cout << "Choose: ";
+        cin >> choice;
+
+
+        switch (choice) {
+
+            case 1:
+                garage.checkIn();
+                break;
+
+            case 2:
+                garage.viewGarage();
+                break;
+
+            case 3:
+                garage.findCar();
+                break;
+
+            case 4:
+                garage.retire();
+                break;
+
+            case 5:
+                garage.report();
+                break;
+
+            case 6:
+                cout << "Goodbye!\n";
+                break;
+
+            default:
+                cout << "Invalid choice!\n";
+        }
+    } while (choice != 6);
+    return 0;
+}1
