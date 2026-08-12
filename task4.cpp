@@ -164,3 +164,4 @@ public:
         out << crew << " " << reliability << "\n";
     }
 };
+m  xfd ckvm
